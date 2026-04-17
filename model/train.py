@@ -5,7 +5,7 @@ from torchvision import datasets, transforms
 from torch.utils.data import DataLoader
 import os
 
-# Device configuration
++# Device configuration
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 # Image transformations
